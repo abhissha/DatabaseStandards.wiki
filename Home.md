@@ -9,3 +9,6 @@
 ## City
 `` Name nvarchar(30)``  
 
+## State
+`` Name nvarchar(50)``  
+

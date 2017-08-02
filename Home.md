@@ -18,5 +18,5 @@
 * ``FirstName nvarchar(50)``  
 * ``LastName nvarchar(50)``   
 * ``MiddleName nvarchar(50)``   
-* ``DisplayName nvarchar(15)`` 
-* ``EmailAddress nvarchar(15)`` 
+* ``DisplayName nvarchar(150)`` 
+* ``EmailAddress nvarchar(50)`` 

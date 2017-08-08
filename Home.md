@@ -28,6 +28,6 @@
 * ``Description nvarchar(256)`` 
 * ``Notes nvarchar(512)`` 
 * ``Percent decimal(8,4)`` 
-* ``Amount decimal(14,2)`` 
+* For big Amounts: ``Amount decimal(14,2)``, For General cases: ``Amount decimal(12,2)``
 * ``Url nvarchar(1024)`` 
 * ``email nvarchar(128)`` 

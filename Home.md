@@ -1,9 +1,11 @@
 # Address Standards
 ### General Address
-* ``AddressLine1 nvarchar(60)``  
-* ``AddressLine2 nvarchar(60)``  
-* ``AddressLine3 nvarchar(60)``   
-* ``PostalCode nvarchar(15)`` 
+* ``AddressLine1 nvarchar(100)``  
+* ``AddressLine2 nvarchar(100)``  
+* ``AddressLine3 nvarchar(100)``   
+* ``PostalCode nvarchar(20)`` 
+* ``Province nvarchar(50)`` 
+* ``County nvarchar(80)`` 
 
  
 ### City
@@ -15,8 +17,8 @@
 # Person Standards
 * ``Title nvarchar(8)`` 
 * ``Suffix nvarchar(10)``  
-* ``FirstName nvarchar(50)``  
-* ``LastName nvarchar(50)``   
-* ``MiddleName nvarchar(50)``   
-* ``DisplayName nvarchar(150)`` 
-* ``EmailAddress nvarchar(50)`` 
+* ``FirstName nvarchar(60)``  
+* ``LastName nvarchar(60)``   
+* ``MiddleName nvarchar(60)``   
+* ``DisplayName nvarchar(180)`` 
+* ``EmailAddress nvarchar(120)`` 

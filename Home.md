@@ -22,3 +22,10 @@
 * ``MiddleName nvarchar(60)``   
 * ``DisplayName nvarchar(180)`` 
 * ``EmailAddress nvarchar(120)`` 
+
+# General Standards
+* ``Name nvarchar(50)`` 
+* ``Description nvarchar(254)`` 
+* ``Notes nvarchar(512)`` 
+* ``Percent decimal(8,4)`` 
+* ``Amount decimal(14,2)`` 
